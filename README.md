@@ -12,7 +12,7 @@ Key Features
 
 # Local Development 
 
-Backend Services
+# Backend Services
 # Auth Service
 cd services/auth-service
 
@@ -28,7 +28,9 @@ cd services/ai-service
 
 go run main.go
 
-Frontend
+# Frontend
 cd services/frontend
+
 bun install
+
 bun run dev
