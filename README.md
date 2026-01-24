@@ -15,14 +15,17 @@ Key Features
 Backend Services
 # Auth Service
 cd services/auth-service
+
 go run main.go
 
 # Todo Service
 cd services/todo-service
+
 go run main.go
 
 # AI Service
 cd services/ai-service
+
 go run main.go
 
 Frontend
